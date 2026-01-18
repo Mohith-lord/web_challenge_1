@@ -1,0 +1,29 @@
+body{
+    text-align: center;
+    background-color: white;
+    color: black;
+    font-size: large;
+    font-weight: 100;
+}
+
+.btn-container{
+    display: flex;
+    justify-content: center;
+    
+}
+
+.btn{
+    height: 200px;
+    width:200px;
+    border-radius: 10px;
+    margin: 2.5rem;
+    box-shadow: 8px 8px 15px grey;
+}
+
+.red{ background-color: #b32e42; }
+.yellow{ background-color: #fcba03; }
+.green{ background-color: #2d8510; }
+.purple{ background-color: #05abf2; }
+
+.flash{ background-color: white; }
+.userflash{ background-color: beige; }
